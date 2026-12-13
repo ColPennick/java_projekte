@@ -18,9 +18,12 @@ Variablen verbinden.
 1. `import java.util.Scanner;` macht die Klasse `Scanner` verfügbar.
 2. `new Scanner(System.in)` verbindet den Scanner mit der Standardeingabe.
 3. `scanner.nextLine()` wartet auf eine Zeile und liefert sie als `String`
-   zurück. Mit Enter schickst du sie ab.
+   zurück. Mit Enter schickst du sie ab. )
 4. `Integer.parseInt(text)` versucht, einen Text wie `"25"` in einen `int`
    umzuwandeln. Ohne die Umwandlung bleibt die Eingabe Text.
+5. `scanner.close()` schließt den Scanner, sobald er nicht mehr benötigt wird.
+   Das gibt die Ressourcen (hier: die Verbindung zu `System.in`) wieder frei.
+   Ohne `close()` bleiben Ressourcen belegt – das kann zu Speicherlecks führen.
 
 Führe das Beispiel aus und gib nacheinander `Mira` und `25` ein. Die
 Ausgabe enthält dann:
