@@ -15,7 +15,7 @@ public class Lernstand {
             } catch (NumberFormatException fehler) {
                 System.out.println("Bitte eine ganze Zahl eingeben.");
                 continue;
-            }
+            } 
 
             if (note == 0) {
                 break;
@@ -25,7 +25,8 @@ public class Lernstand {
                 continue;
             }
             noten.add(note);
-        }
+        } 
+        scanner.close(); // Scanner nach der Benutzung immer schließen, um Ressourcen freizugeben :) 
 
         auswerten(noten);
     }
