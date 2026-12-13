@@ -2,8 +2,7 @@
 
 Dieser Lernpfad vermittelt Grundlagen der Programmierung und der Sprache Java
 in kleinen Schritten. Er richtet sich an Einsteigerinnen und Einsteiger,
-insbesondere im Rahmen einer Umschulung zur Fachinformatikerin oder zum
-Fachinformatiker. Die Erklärungen sollen auch später als Nachschlagehilfe dienen.
+Die Erklärungen sollen auch als Nachschlagehilfe dienen.
 
 ## Was ist Java?
 
@@ -73,9 +72,8 @@ Schleifen werden in [Einheit 05](05-schleifen/README.md) ausführlich behandelt.
 
 Für den Anfang sind keine Programmierkenntnisse nötig. Um das Beispiel selbst
 auszuführen, benötigst du ein Java Development Kit (JDK). Wir gehen davon aus,
-dass IntelliJ IDEA installiert ist; darin kannst du Java-Code schreiben und
-ausführen. Visual Studio ist ebenfalls verfügbar, wird für den Einstieg aber
-nicht benötigt. Alternativ kannst du einen Texteditor und ein Terminal nutzen.
+dass eine IDE wie IntelliJ IDEA installiert ist; darin kannst du Java-Code schreiben und
+ausführen. Visual Studio ist ebenfalls kostenlos verfügbar. Alternativ kannst du einen Texteditor und ein Terminal nutzen.
 Die [erste Einheit](01-einstieg/README.md) erklärt die nötigen Schritte.
 
 ## Beispiele ausführen
